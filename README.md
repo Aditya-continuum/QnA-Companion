@@ -86,8 +86,8 @@ Each query logs:
 ## Getting Started
 
 ```bash
-git clone https://github.com/RovenNorferk/Insightful-RAG-Companion.git
-cd Insightful-RAG-Companion
+git clone https://github.com/Aditya-continuum/QnA-Companion.git
+cd QnA Companion
 python -m venv venv
 source venv/bin/activate   # On Windows: venv\Scripts\activate
 pip install --upgrade pip
@@ -115,3 +115,4 @@ streamlit run app.py
 - Containerize the app using Docker
 
 - Implement user feedback and rating for LLM responses
+
